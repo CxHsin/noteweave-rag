@@ -1,0 +1,39 @@
+:root {
+  --bg: #f5f0e6;
+  --panel: #fffaf2;
+  --ink: #1c2a22;
+  --muted: #5a695f;
+  --line: #d8ceb8;
+  --accent: #1f6d52;
+  --accent-soft: #d7efe5;
+  --warm: #c66b3d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background:
+    radial-gradient(circle at top, rgba(215, 239, 229, 0.7), transparent 28%),
+    linear-gradient(180deg, #f7f1e6 0%, #efe4d0 100%);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+body {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+textarea {
+  font: inherit;
+}
